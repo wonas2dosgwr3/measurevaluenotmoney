@@ -1574,12 +1574,12 @@ https://youtu.be/R97L-nkgrxo?feature=shared
 
 <br><br><br>
 
-`4.3h.  37wop3h. [Nov28,2026]`
+`4.3h.  37wop3h. [Nov28,Dec4,2026]`
 
 >>>>> ##### ***[THE HOMELESS (HUNTING AND GATHERING) DOLLAR. Part 37. WORLD WITHOUT PRICES-3. Part H.]***<br>
 
-# ***WORLD WITHOUT PRICES-3. Part H. <ins>LANDFILL dollars. NOT FOR LAND USE (<ins>LESS!!!!!</ins> LAND)!!!!!  For interfering with land use (MORE!!!!! LAND)!!!!!  For DESTROYING LAND USE (MORE!!!!! LAND)!!!!!***<br>
- he race for land. The race for POVERTY!!!!!</ins> The race for AVOIDING PEOPLE!!!!! For AVOIDING SHELTER. For AVOIDING SAFETY. The race for hunting and gathering. For sweating the small stuff. For minding other people's business.***<br>
+# ***WORLD WITHOUT PRICES-3. Part H. <ins>LANDFILL dollars. NOT FOR LAND USE (<ins>for LESS!!!!!</ins> LAND)!!!!!  For interfering with land use (for MORE!!!!! LAND)!!!!!  For DESTROYING LAND USE (for MORE!!!!! LAND)!!!!! Land use to to landfill, NOTHING BUT LANDFILL DOLLARS!!!!!, specialization to hunting and gathering, LESS LAND TO MORE LAND!!!!!, prosperity to poverty. ***<br>
+>> ## ***The race for land. The race for POVERTY!!!!!</ins> The race for INEQUALITY!!!!!, for  AVOIDING PEOPLE!!!!! , for AVOIDING SHELTER, for AVOIDING SAFETY. The race for hunting and gathering. For sweating the small stuff. For minding other people's business.***<br>
 >>> ### ***"A rural Zulu can build a decent shelter out of sticks, a puddle of mud and a handful of grass,"***<br>
 >>>>> ##### ***- <ins>The Elephant Whisperer</ins>, Lawrence Anthony with Graham Spence, 2009. Chap 2.***<br>
 >>> ### ***"It hasn't always been like that. Indeed, just a few decades ago Zulus revered elephants. They still roar ... You are the Elephant - as praise to their king at public gatherings. ... evoking memories of a time when these iconic creatures were hugely esteemed."***<br>
