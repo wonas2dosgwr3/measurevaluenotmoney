@@ -1581,7 +1581,7 @@ https://youtu.be/R97L-nkgrxo?feature=shared
 # ***WORLD WITHOUT PRICES-3. Part H. LANDFILL dollars. NOT FOR LAND USE (not for <ins>LESS!!!!!</ins> LAND)!!!!! INSTEAD for interfering with land use (for MORE!!!!! LAND)!!!!! For DESTROYING LAND USE (for MORE!!!!! LAND)!!!!! Land use to landfill, to NOTHING BUT LANDFILL DOLLARS!!!!!, <ins>specialization to hunting and gathering, LESS LAND TO MORE LAND!!!!!, prosperity to poverty.</ins>***<br>
 >> ## ***<ins>The race for land.</ins> The race for POVERTY!!!!! The race for INEQUALITY!!!!!, for AVOIDING PEOPLE!!!!!, for AVOIDING SHELTER, for AVOIDING SAFETY. The race for hunting and gathering. For sweating the small stuff. For minding other people's business.***<br>
 >>> ### ***"A rural Zulu can build a decent shelter out of sticks, a puddle of mud and a handful of grass,"***<br>
->>>>> ##### ***- <ins>The Elephant Whisperer</ins>, Lawrence Anthony with Graham Spence, 2009. Chap 2.***<br>
+>>>>> ##### ***- <ins>The Elephant Whisperer</ins>, Lawrence Anthony with Graham Spence, 2009. Chap 2.***<br><br>
 >>> ### ***"It hasn't always been like that. Indeed, just a few decades ago Zulus revered elephants. They still roar ... You are the Elephant - as praise to their king at public gatherings. ... evoking memories of a time when these iconic creatures were hugely esteemed."***<br>
 >>> ### ***"No longer. In Africa today elephants are simply competitors in <ins>THE RACE FOR THE LAND."</ins>***<br>
 [formatting added]
