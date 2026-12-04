@@ -1578,7 +1578,7 @@ https://youtu.be/R97L-nkgrxo?feature=shared
 
 >>>>> ##### ***[THE HOMELESS (HUNTING AND GATHERING) DOLLAR. Part 37. WORLD WITHOUT PRICES-3. Part H.]***<br>
 
-# ***WORLD WITHOUT PRICES-3. Part H. <ins>LANDFILL dollars. NOT FOR LAND USE (<ins>for LESS!!!!!</ins> LAND)!!!!!  For interfering with land use (for MORE!!!!! LAND)!!!!!  For DESTROYING LAND USE (for MORE!!!!! LAND)!!!!! Land use to to landfill, NOTHING BUT LANDFILL DOLLARS!!!!!, specialization to hunting and gathering, LESS LAND TO MORE LAND!!!!!, prosperity to poverty.***<br>
+# ***WORLD WITHOUT PRICES-3. Part H. LANDFILL dollars. NOT FOR LAND USE (<ins>not for LESS!!!!!</ins> LAND)!!!!! INSTEAD for interfering with land use (for MORE!!!!! LAND)!!!!!  For DESTROYING LAND USE (for MORE!!!!! LAND)!!!!! Land use to to landfill, NOTHING BUT LANDFILL DOLLARS!!!!!, <ins>specialization to hunting and gathering, LESS LAND TO MORE LAND!!!!!, prosperity to poverty.***</ins><br>
 >> ## ***<ins>The race for land.</ins> The race for POVERTY!!!!!</ins> The race for INEQUALITY!!!!!, for  AVOIDING PEOPLE!!!!! , for AVOIDING SHELTER, for AVOIDING SAFETY. The race for hunting and gathering. For sweating the small stuff. For minding other people's business.***<br>
 >>> ### ***"A rural Zulu can build a decent shelter out of sticks, a puddle of mud and a handful of grass,"***<br>
 >>>>> ##### ***- <ins>The Elephant Whisperer</ins>, Lawrence Anthony with Graham Spence, 2009. Chap 2.***<br>
